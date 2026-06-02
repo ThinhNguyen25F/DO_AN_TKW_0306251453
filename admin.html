@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HyperX Admin</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+    <div class="container">
+        <img src="https://row.hyperx.com/cdn/shop/files/hyperxlogo_300x.svg?v=1751339570" class="logo">
+        <h1>QUẢN LÝ SẢN PHẨM</h1>
+        <div class="form">
+            <input type="text" id="productName" placeholder="Tên sản phẩm">
+            <input type="text" id="productPrice" placeholder="Giá tiền">
+            <button onclick="addProduct()">Thêm sản phẩm</button>
+        </div>
+        <table id="productTable">
+            <tr>
+                <th>STT</th>
+                <th>Tên sản phẩm</th>
+                <th>Giá tiền</th>
+                <th>Tiến trình</th>
+                <th></th>
+            </tr>
+        </table>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,217 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background-color: #232323;
+}
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    padding: 5px 40px;
+    border-bottom: 1px solid #ddd;
+    position: relative;
+}
+.logo-box {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    left: 30px;
+}
+
+.logo-box img {
+    height: 55px;
+    width: 100px;
+    object-fit: contain;
+    transition: all 0.2s;
+}
+
+.logo-box:hover img {
+    transform: scale(1.1);
+}
+.nav-menu {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #000;
+    padding: 10px 15px;
+    font-size: 18px;
+    font-weight: 500;
+    display: inline-block;
+    transition: all 0.2s;
+}
+
+.nav-menu a:hover {
+    color: #ff0000;
+    transform: scale(1.11);
+}
+.nav-item {
+    position: relative;
+    display: flex;
+}
+
+ .dropdown{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    list-style: none;
+    min-width: 180px;
+    display: none;
+    border-radius: 10px;
+    padding-left: 0;
+}
+
+ .dropdown a{
+    display: block;
+    text-align: left;
+    padding: 12px 15px;
+    border-radius: 10px;
+}
+.dropdown li a:hover {
+    background-color: #f5f5f5;
+    transform: translateX(10px);
+}
+.nav-item:hover .dropdown {
+    display: block;
+
+}
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+.container .body-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.container .body-content .title {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.container .body-content .first-content {
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    text-align: center;
+}
+
+.container .body-content .first-content .card {
+    flex: 1;
+    background-color: black;
+    margin: 0 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+}
+
+.container .body-content .first-content img {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    padding-top: 10px;
+    transition: all 0.5s ease;
+}
+
+.container .body-content .first-content img:hover {
+    transform: translateY(-3px) scale(1.01);
+}
+
+.container .body-content .first-content p {
+    font-size: 14px;
+    transition: all 1s ease;
+    font-weight: bold;
+    color: white;
+}
+
+.container .body-content .first-content p:hover {
+    color: red;
+}
+
+.container .body-content .last-content {
+    display: flex;
+    gap: 30px;
+}
+
+.container .body-content .last-content .left-sidebar {
+    flex: 2;
+}
+
+.container .body-content .last-content .right-sidebar {
+    flex: 1;
+}
+
+.container .body-content .last-content .left-sidebar h1, .container .body-content
+.last-content .right-sidebar h1 {
+    margin-bottom: 20px;
+    border-bottom: 3px solid red;
+    padding-bottom: 5px;
+}
+
+.container .body-content .last-content .left-sidebar .last-content-card {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.container .body-content .last-content .left-sidebar .last-content-card img {
+    width: 250px;
+    height: 150px;
+    border-radius: 10px;
+    transition: all 0.5s ease;
+}
+
+.container .body-content .last-content .left-sidebar .last-content-card img:hover {
+    transform: translateY(-3px) scale(1.01);
+}
+
+.container .body-content .last-content .left-sidebar .content h2 {
+    margin-bottom: 10px;
+    transition: all 1s ease;
+}
+
+.container .body-content .last-content .left-sidebar .content h2:hover {
+    color: red;
+}
+
+.container .body-content .last-content .left-sidebar .content p {
+    color: gray;
+}
+
+.container .body-content .last-content .right-sidebar .last-content-card {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+.container .body-content .last-content .right-sidebar .last-content-card img {
+    width: 120px;
+    height: 80px;
+    border-radius: 10px;
+    transition: all 0.5s ease;
+
+}
+
+.container .body-content .last-content .right-sidebar .last-content-card img:hover {
+    transform: translateY(-3px) scale(1.01);
+}
+
+.container .body-content .last-content .right-sidebar .content p {
+    color: gray;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 1s ease;
+}
+
+.container .body-content .last-content .right-sidebar .content p:hover {
+    color: red;
+}
